@@ -5,7 +5,19 @@
 
 # Hi, I'm Talha 👋
 
-### CSE Student | Aspiring Software Developer
+### CSE Student | 
+
+Aspiring Software Developer
+
+Full-Stack Development
+
+Backend Engineering
+
+Secure Web Applications
+
+Database Architecture
+
+Software System Design
 
 **Building meaningful projects. Learning new technologies. Solving real problems.**
 
